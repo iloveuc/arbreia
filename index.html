@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+	<div id="init">
+		
+	<p id="texte">Entrez la racine:</p> 
+	<input type='number' id="racine" name='racine'/>
+ <!-- <input type='button' value='Valider' onclick='alert(document.getElementById("racine").value);' />
+-->
+ <br />
+	<input type='button' value='Valider' onclick='createTree(document.getElementById("racine").value);' />
+	 <br />
+
+	<!-- ajouter bouton pour arbre null -->
+	<input type='button' value='Arbre null? cliquez ici:' onclick='createTreeNull();' />
+
+	</div>
+
+<div id="arbre">
+	<!-- creation node -->
+	<!-- affichage arbre -->
+</div>
+		
+ <!--
+  This script places a badge on your repl's full-browser view back to your repl's cover
+  page. Try various colors for the theme: dark, light, red, orange, yellow, lime, green,
+  teal, blue, blurple, magenta, pink!
+  -->
+
+	<script src="node.js"></script>
+  <script src="main.js"></script>
+
+	
+  <script src="https://replit.com/public/js/replit-badge.js" theme="magenta" defer></script> 
+</body>
+
+</html>
